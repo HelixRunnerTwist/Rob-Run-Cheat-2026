@@ -91,8 +91,6 @@
 | Reveal All Players on Map | Unlock All Achievements |
 | Disable Visual Distortion | Instant Server Switch |
 
-*Functionality has not been independently verified.*
-
 ---
 
 <a name="installation-guide"></a>
@@ -130,7 +128,7 @@ Toggle the available options or load a preset.
 | Parameter | Information |
 |:---|:---|
 | Anti-Cheat Compatibility | Reported by the project author |
-| Last Reported Test | 27.11 |
+| Last Reported Test | 12.12 |
 | Operating System | Windows |
 | Architecture | x64 |
 
@@ -149,7 +147,7 @@ Click the DOWNLOAD button and follow the Installation Guide above.
 <details>
 <summary><b>Is anti-cheat compatibility guaranteed?</b></summary>
 
-As of December 3, the cheat works and is not detected by the anti‑cheat Bypass.
+As of December 12, the cheat works and is not detected by the anti‑cheat Bypass.
 
 </details>
 
